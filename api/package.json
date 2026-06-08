@@ -22,7 +22,7 @@
   "homepage": "https://github.com/ptr97/FantasyLeagueNBA#readme",
   "dependencies": {
     "@babel/polyfill": "^7.2.5",
-    "axios": "^0.18.0",
+    "axios": "^0.32.0",
     "bcrypt": "^3.0.2",
     "cors": "^2.8.5",
     "db": "^1.1.1",
